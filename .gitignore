@@ -1,0 +1,22 @@
+# Visual Studio / MSVC build output and caches
+.vs/
+x64/
+x86/
+Debug/
+Release/
+ipch/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+*.iobj
+*.ipdb
+*.VC.db
+*.VC.opendb
+*.suo
+*.vcxproj.user
